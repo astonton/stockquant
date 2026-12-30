@@ -1,17 +1,17 @@
 Ticker,Nama,Region,Harga,Fair Value,MoS (%),Status Valuasi,P/E,P/B,ROE (%),Div Yield (%),RSI (14),Tren (vs MA200),F-Score
-BBCA.JK,Bank Central Asia Tbk,Indonesia,5975.0,8836.5,32.38,Undervalued (Diskon),12.37,2.59,21.2,602.0,47.06,Downtrend (Bearish),6
-BBRI.JK,Bank Rakyat Indonesia (Persero),Indonesia,3040.0,798.31,-280.8,Overvalued (Mahal),7.2,1.35,18.74,1161.0,46.67,Downtrend (Bearish),5
-BMRI.JK,Bank Mandiri (Persero) Tbk,Indonesia,3990.0,31002.06,87.13,Undervalued (Diskon),5.78,1.27,21.76,1368.0,52.63,Downtrend (Bearish),6
-ASII.JK,Astra International Tbk,Indonesia,5525.0,9931.33,44.37,Undervalued (Diskon),7.41,0.92,11.63,687.0,42.86,Uptrend (Bullish),3
-TLKM.JK,Telkom Indonesia (Persero) Tbk.,Indonesia,2180.0,5621.44,61.22,Undervalued (Diskon),13.36,1.76,16.3,1043.0,60.42,Downtrend (Bearish),3
-ICBP.JK,Indofood CBP Sukses Makmur Tbk.,Indonesia,7000.0,10503.61,33.36,Undervalued (Diskon),9.93,1.48,13.51,385.0,41.18,Uptrend (Bullish),3
-UNTR.JK,United Tractors Tbk,Indonesia,23950.0,54939.62,56.41,Undervalued (Diskon),10.91,0.83,7.41,349.0,46.15,Downtrend (Bearish),3
-ADRO.JK,Alamtri Resources Indonesia Tbk,Indonesia,2240.0,-,-,Tidak Tersedia,5.65,12800.0,14.19,1436.0,36.19,Uptrend (Bullish),2
-AAPL,Apple Inc.,US,343.76,135.4,-153.88,Overvalued (Mahal),38.28,44.57,142.26,31.0,44.72,Uptrend (Bullish),6
-MSFT,Microsoft Corporation,US,463.73,130.45,-255.48,Overvalued (Mahal),24.2,7.32,34.22,85.0,52.15,Uptrend (Bullish),5
-GOOGL,Alphabet Inc.,US,290.16,179.96,-61.24,Overvalued (Mahal),15.15,5.41,44.29,30.0,52.02,Downtrend (Bearish),5
-AMZN,"Amazon.com, Inc.",US,274.04,10.29,-2562.72,Overvalued (Mahal),22.15,4.83,27.42,0.0,71.25,Uptrend (Bullish),4
-NVDA,NVIDIA Corporation,US,141.85,58.26,-143.49,Overvalued (Mahal),15.24,12.8,117.36,71.0,59.61,Downtrend (Bearish),4
-META,"Meta Platforms, Inc.",US,729.11,301.13,-142.13,Overvalued (Mahal),24.88,6.84,32.26,29.0,72.08,Uptrend (Bullish),4
-BRK-B,Berkshire Hathaway Inc. New,US,589.19,257.98,-128.38,Overvalued (Mahal),16.53,0.0,10.57,0.0,60.67,Uptrend (Bullish),4
-TSLA,"Tesla, Inc.",US,385.83,22.76,-1595.41,Overvalued (Mahal),423.99,17.08,3.84,0.0,60.62,Uptrend (Bullish),5
+BBCA.JK,Bank Central Asia Tbk,Indonesia,6050.0,8834.02,31.51,Undervalued (Diskon),12.53,2.62,21.2,604.0,50.0,Uptrend (Bullish),6
+BBRI.JK,Bank Rakyat Indonesia (Persero),Indonesia,3070.0,798.31,-284.56,Overvalued (Mahal),7.27,1.37,18.74,1138.0,54.39,Uptrend (Bullish),5
+BMRI.JK,Bank Mandiri (Persero) Tbk,Indonesia,4030.0,31002.06,87.0,Undervalued (Diskon),5.82,1.28,21.76,1357.0,55.74,Downtrend (Bearish),6
+ASII.JK,Astra International Tbk,Indonesia,5550.0,9931.33,44.12,Undervalued (Diskon),7.44,0.93,11.63,709.0,43.24,Uptrend (Bullish),3
+TLKM.JK,Telkom Indonesia (Persero) Tbk.,Indonesia,2180.0,5621.44,61.22,Undervalued (Diskon),13.36,1.76,16.3,1024.0,57.78,Downtrend (Bearish),3
+ICBP.JK,Indofood CBP Sukses Makmur Tbk.,Indonesia,7025.0,10503.61,33.12,Undervalued (Diskon),9.89,1.48,13.51,377.0,40.0,Uptrend (Bullish),3
+UNTR.JK,United Tractors Tbk,Indonesia,23750.0,54939.62,56.77,Undervalued (Diskon),10.82,0.83,7.41,357.0,37.75,Downtrend (Bearish),3
+ADRO.JK,Alamtri Resources Indonesia Tbk,Indonesia,2260.0,-,-,Tidak Tersedia,5.7,12914.29,14.19,1533.0,37.13,Uptrend (Bullish),2
+AAPL,Apple Inc.,US,343.4,135.4,-153.62,Overvalued (Mahal),38.24,44.52,142.26,31.0,39.31,Uptrend (Bullish),6
+MSFT,Microsoft Corporation,US,461.84,130.45,-254.03,Overvalued (Mahal),24.1,7.29,34.22,85.0,42.75,Uptrend (Bullish),5
+GOOGL,Alphabet Inc.,US,285.55,179.96,-58.68,Overvalued (Mahal),14.93,5.32,44.29,31.0,50.82,Downtrend (Bearish),5
+AMZN,"Amazon.com, Inc.",US,273.99,10.29,-2562.23,Overvalued (Mahal),22.13,4.83,27.42,0.0,68.17,Uptrend (Bullish),4
+NVDA,NVIDIA Corporation,US,140.11,58.26,-140.51,Overvalued (Mahal),15.05,12.64,117.36,71.0,58.86,Downtrend (Bearish),4
+META,"Meta Platforms, Inc.",US,722.07,301.13,-139.79,Overvalued (Mahal),24.64,6.78,32.26,29.0,67.6,Uptrend (Bullish),4
+BRK-B,Berkshire Hathaway Inc. New,US,590.88,257.98,-129.04,Overvalued (Mahal),16.54,0.0,10.57,0.0,61.06,Uptrend (Bullish),4
+TSLA,"Tesla, Inc.",US,384.24,22.76,-1588.42,Overvalued (Mahal),426.93,17.01,3.84,0.0,61.98,Uptrend (Bullish),5
